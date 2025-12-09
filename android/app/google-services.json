@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "423060295588",
+    "firebase_url": "https://koneksi-cafe-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "koneksi-cafe",
+    "storage_bucket": "koneksi-cafe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:423060295588:android:432f935c227a6c43b63b31",
+        "android_client_info": {
+          "package_name": "com.example.cafee"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByHbx0Jjmc8NCDjGBOpruFPlbp8MjJQqo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
